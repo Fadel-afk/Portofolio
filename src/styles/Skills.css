@@ -1,0 +1,194 @@
+.skills{
+  min-height:100vh;
+
+  padding:140px 10% 100px;
+
+  position:relative;
+
+}
+
+.skills::before{
+  content:"";
+
+  position:absolute;
+
+  top:-250px;
+  left:50%;
+
+  transform:translateX(-50%);
+
+  width:90%;
+  height:500px;
+
+  background:rgb(67, 56, 202);
+
+  border-radius:50%;
+
+  filter:blur(200px);
+
+  opacity:.3;
+
+  pointer-events:none;
+
+  z-index:-1;
+}
+
+.skills-header{
+  text-align:center;
+
+  margin-bottom:80px;
+}
+
+.skills-header h2{
+  font-size:46px;
+  font-weight:700;
+  color: rgb(99, 102, 241);
+}
+
+.skills-header span{
+  color:white;
+  font-size: 36px;
+}
+
+.skills-header p{
+  margin-top:12px;
+
+  color:#9c9c9c;
+
+  font-size:18px;
+}
+
+.skill-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.skills-content{
+  display:flex;
+  width: 800px;
+  flex-direction:column;
+
+  gap:60px;
+}
+
+.skill-category h3{
+  font-size:18px;
+
+  margin-bottom:24px;
+}
+
+.skills-grid{
+  display:flex;
+
+  flex-wrap:wrap;
+
+  gap:14px;
+}
+
+.skill-item{
+  display:flex;
+  
+  align-items:center;
+
+  gap:10px;
+
+  padding:14px 18px;
+
+  border-radius:14px;
+
+  background:
+    rgba(255,255,255,.025);
+
+  border:
+    1px solid rgba(255,255,255,.06);
+
+  backdrop-filter:
+    blur(10px);
+
+  transition:
+    transform .3s ease,
+    border-color .3s ease,
+    box-shadow .3s ease,
+    background .3s ease;
+}
+
+.skill-item:hover{
+  transform:translateY(-4px);
+
+  border-color:
+    rgba(99, 102, 241,.25);
+
+  background:
+    rgba(99, 102, 241,.05);
+
+  box-shadow:
+    0 0 20px rgba(99, 102, 241,.12);
+}
+
+.skill-icon{
+  font-size:18px;
+
+  color:rgb(99, 102, 241);
+
+  transition:.3s;
+}
+
+.skill-item:hover .skill-icon{
+  transform:scale(1.15);
+}
+
+.skill-item span{
+  color:#d7d7d7;
+
+  font-size:14px;
+
+  font-weight:500;
+}
+
+@media(max-width:768px){
+
+  .skills{
+    padding:120px 24px 80px;
+  }
+
+  .skills-header{
+    margin-bottom:20px;
+  }
+
+  .skills-header h2{
+    font-size:35px;
+    margin-bottom: 10px;
+  }
+
+  .skills-header span{
+    font-size: 30px;
+  }
+
+  .skills-header p{
+    font-size:16px;
+    margin: 0;
+  }
+
+  .skill-category h3{
+    font-size:18px;
+    margin-bottom: 10px;
+  }
+
+  .skills-grid{
+    gap:12px;
+  }
+
+  .skill-item{
+    padding:12px 16px;
+  }
+
+  .skill-item span{
+    font-size:14px;
+  }
+
+  .skills-content{
+    gap: 30px;
+  }
+
+}

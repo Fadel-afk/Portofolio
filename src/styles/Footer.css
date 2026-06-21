@@ -1,0 +1,28 @@
+.footer{
+  padding:50px 24px 40px;
+
+  text-align:center;
+}
+
+.footer-line{
+  width:100%;
+  height:1px;
+
+  margin-bottom:30px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(255,255,255,.15),
+      transparent
+    );
+}
+
+.footer-copy{
+  color:#777;
+
+  font-size:14px;
+
+  letter-spacing:.5px;
+}
